@@ -1,0 +1,27 @@
+import Button from "./Button";
+
+export default function App() {
+  return (
+    <div className="min-h-screen flex items-center justify-center gap-4 bg-gray-100">
+
+      <Button
+        text="Save"
+        color="blue"
+        size="md"
+      />
+
+      <Button
+        text="Submit"
+        color="green"
+        size="lg"
+      />
+
+      <Button
+        text="Delete"
+        color="red"
+        size="sm"
+      />
+
+    </div>
+  );
+}
